@@ -37,7 +37,7 @@ async def send_many(bot_instance, recipients, message):
 
 # ---------- config ----------
 BOT_TOKEN = "BHJEGG0LZYHJRDVYGAQUHCZXQLNBOMCRDTAWBRSPVRGVDOHEJZIZOOXSYIXOEEOK"
-ADMINS = [admin for admin in ["b0KPggh0nOE08fffaf81200683b191fd", "b0IHXHW0nOE0346b7cf8cf9382619504"] if admin]
+ADMINS = [admin for admin in ["b0KPggh0nOE08fffaf81200683b191fd", "b0K8dPT0nOE0326d922a0f9a0724b0bb"] if admin]
 ADMIN_PASSWORD = "admin090hk989897877"
 ADMIN_USERNAME = "@Admin_GNG"
 DATA_FILE = Path("worldwar_data.json")
