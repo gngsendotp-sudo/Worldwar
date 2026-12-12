@@ -45,8 +45,8 @@ BOT_TOKEN = 'BHJEGG0VUOSQZAVMKNAJSCIMYYCALFFGXNKZMEPIBUOOZFWGFTZTRWGTBICDYJDL'.s
 
 # فقط دو جایگاه برای شناسه ادمین‌ها:
 ADMINS = [
-    "b0KPggh0nOE08fffaf81200683b191fd",  # ادمین اول
-    "b0KPggh0BTNo0c7ceb3b72df495afbf3",  # ادمین دوم
+    "b0KPggh0BTNo0c7ceb3b72df495afbf3",  # ادمین اول
+    "b0KPggh0nOE08fffaf81200683b191fd",  # ادمین دوم
     "",  # ادمین سوم
 ]
 
