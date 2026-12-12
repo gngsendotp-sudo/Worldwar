@@ -84,7 +84,7 @@ async def send_many(bot_instance, recipients, message):
 
 # ---------- تنظیمات اصلی (برای اجرای مستقیم با Python) ----------
 # فقط توکن ربات را در همین یک خط وارد کنید.
-BOT_TOKEN = (os.getenv('BOT_TOKEN') or 'توکن_جدید_ربات_را_اینجا_قرار_دهید').strip()
+BOT_TOKEN = (os.getenv('BHJEGG0LZYHJRDVYGAQUHCZXQLNBOMCRDTAWBRSPVRGVDOHEJZIZOOXSYIXOEEOK') or 'توکن_جدید_ربات_را_اینجا_قرار_دهید').strip()
 
 # فقط دو جایگاه برای شناسه ادمین‌ها:
 ADMINS = [
@@ -94,15 +94,15 @@ ADMINS = [
 ]
 
 # رمز پنل ادمین فقط از این یک خط خوانده می‌شود.
-ADMIN_PASSWORD = (os.getenv('ADMIN_PASSWORD') or 'رمز_جدید_پنل_را_اینجا_قرار_دهید').strip()
+ADMIN_PASSWORD = (os.getenv('admin090hk989897877') or 'رمز_جدید_پنل_را_اینجا_قرار_دهید').strip()
 
 # GapGPT advisor (OpenAI-compatible Chat Completions API)
 AI_API_BASE = 'https://api.gapgpt.ir/v1'
-AI_API_KEY = (os.getenv('AI_API_KEY') or 'کلید_جدید_AI_API_KEY_را_اینجا_قرار_دهید').strip()
+AI_API_KEY = (os.getenv('sk-ebo3UB8De0MogU6iBl5d6QicDJ6jz2BKXYnkd9vIVdGGlmuf') or 'کلید_جدید_AI_API_KEY_را_اینجا_قرار_دهید').strip()
 AI_MODEL = 'gpt-4o-mini'
 AI_DAILY_LIMIT = 5
 # کلید مستقل برای هوش مصنوعی کشور BOT_AI؛ کلید مشاور و بورس بالا دست‌نخورده می‌ماند.
-BOT_AI_API_KEY = (os.getenv('BOT_AI_API_KEY') or 'کلید_جدید_BOT_AI_API_KEY_را_اینجا_قرار_دهید').strip()
+BOT_AI_API_KEY = (os.getenv('sk-RPaGvM4GgLT7ktYkrmtB6Z58gzjVLJY2ZHLIH7uBPLcvyd7f') or 'کلید_جدید_BOT_AI_API_KEY_را_اینجا_قرار_دهید').strip()
 BOT_AI_API_MODEL = AI_MODEL
 BOT_AI_MAX_CALLS_PER_DAY = 24
 ADMIN_USERNAME = "@Admin_GNG"
