@@ -84,7 +84,7 @@ async def send_many(bot_instance, recipients, message):
 
 # ---------- تنظیمات اصلی ----------
 # فقط یک توکن ربات
-BOT_TOKEN = "توکن_ربات_را_اینجا_قرار_بده".strip()
+BOT_TOKEN = "BHJEGG0VUOSQZAVMKNAJSCIMYYCALFFGXNKZMEPIBUOOZFWGFTZTRWGTBICDYJDL".strip()
 
 # شناسه ادمین‌ها
 ADMINS = [
@@ -92,17 +92,17 @@ ADMINS = [
     "شناسه_ادمین_دوم",
 ]
 
-ADMIN_PASSWORD = "رمز_پنل_ادمین".strip()
+ADMIN_PASSWORD = "admin090hk989897877".strip()
 
 # فقط دو کلید API:
 # کلید اول: مشاور هوشمند و بورس
 # کلید دوم: هوش مصنوعی ایتالیا
 AI_API_BASE = "https://api.gapgpt.ir/v1"
-AI_API_KEY = "کلید_API_مشاور_و_بورس".strip()
+AI_API_KEY = "sk-ebo3UB8De0MogU6iBl5d6QicDJ6jz2BKXYnkd9vIVdGGlmuf".strip()
 AI_MODEL = "gpt-4o-mini"
 AI_DAILY_LIMIT = 5
 
-BOT_AI_API_KEY = "کلید_API_ایتالیا".strip()
+BOT_AI_API_KEY = "sk-RPaGvM4GgLT7ktYkrmtB6Z58gzjVLJY2ZHLIH7uBPLcvyd7f".strip()
 BOT_AI_API_MODEL = AI_MODEL
 BOT_AI_MAX_CALLS_PER_DAY = 24
 
