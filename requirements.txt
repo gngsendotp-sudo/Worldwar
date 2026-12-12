@@ -1,2 +1,2 @@
-rubka==8.1.10
+rubka==8.1.13
 Pillow
