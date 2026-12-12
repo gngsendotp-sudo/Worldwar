@@ -41,7 +41,7 @@ async def send_many(bot_instance, recipients, message):
 
 # ---------- تنظیمات اصلی (برای اجرای مستقیم با Python) ----------
 # فقط توکن ربات را در همین یک خط وارد کنید.
-BOT_TOKEN = 'BHJEGG0LZYHJRDVYGAQUHCZXQLNBOMCRDTAWBRSPVRGVDOHEJZIZOOXSYIXOEEOK'.strip()
+BOT_TOKEN = 'BHJEGG0VUOSQZAVMKNAJSCIMYYCALFFGXNKZMEPIBUOOZFWGFTZTRWGTBICDYJDL'.strip()
 
 # فقط دو جایگاه برای شناسه ادمین‌ها:
 ADMINS = [
