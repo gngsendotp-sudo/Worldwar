@@ -1,2 +1,2 @@
-Rubka==8.1.13
+rubpy
 Pillow
